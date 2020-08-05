@@ -8,7 +8,7 @@
 
 **Bug 04** - [Application is retuning that factorial as infinity.](https://docs.google.com/document/d/1418mPcILxYcSamINybej8hJGp2z9DTwoKR4Jsj-MUBs/edit?usp=sharing)
 
-**Bug 05** - [Links are wrong.](https://docs.google.com/document/d/1xmirH2gM2GoHKko10M5OR3h7NnXnzjwuZzCNk_up5w4/edit?usp=sharing)
+**Bug 05** - [Name of the links are wrong.](https://docs.google.com/document/d/1xmirH2gM2GoHKko10M5OR3h7NnXnzjwuZzCNk_up5w4/edit?usp=sharing)
 
 **Improvement 01** - [Error message to no integers values.](https://docs.google.com/document/d/1GkOUC71CV2SagsKfmgxzr7TWoBmQVOqSN4Aw2fyZFR0/edit?usp=sharing)
 
